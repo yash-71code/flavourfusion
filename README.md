@@ -57,6 +57,8 @@ flavour-fusion/
 1. Get a Google Gemini API key.
 2. Open script.js.
 3. Replace PASTE_YOUR_API_KEY_HERE with your API key.
+
+
    **Team Details**
    1] JYOSHNA DAMINENI
    2] GALI GEETHIKA CHOWDARY
