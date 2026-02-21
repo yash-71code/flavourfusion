@@ -61,7 +61,11 @@ flavour-fusion/
 
    **Team Details**
    1] JYOSHNA DAMINENI
+   
    2] GALI GEETHIKA CHOWDARY
+   
    3] BEERE YASWANTH
+   
    4] KEERTHIPATI MOKSHITHA
+   
    5] TAPASI SRAVAN KUMAR REDDY
