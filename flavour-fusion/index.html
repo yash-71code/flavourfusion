@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flavour Fusion - AI Recipe Blogging</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🍲 Flavour Fusion</h1>
+    <p class="sub">AI-Driven Recipe Blogging (GenAI Project)</p>
+    <p class="sub">Type a topic + word count → get an AI recipe blog ✨</p>
+
+    <div class="card">
+      <label>Recipe Topic</label>
+      <input id="topic" type="text" placeholder="e.g., Vegan Chocolate Cake" />
+
+      <label>Word Count</label>
+      <select id="wordCount">
+        <option value="800">800 words</option>
+        <option value="1200">1200 words</option>
+        <option value="1500">1500 words</option>
+      </select>
+
+      <button id="generateBtn">Generate Blog ✨</button>
+
+      <div id="loading" class="hidden">
+        <div class="loader"></div>
+        <p id="joke" class="joke"></p>
+        <p class="hint">Generating your blog…</p>
+      </div>
+
+      <div id="resultBox" class="hidden">
+        <div class="head">
+          <h2>📄 Generated Blog</h2>
+          <button id="copyBtn" class="copy">Copy</button>
+        </div>
+        <pre id="result"></pre>
+      </div>
+
+      <p id="error" class="error"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
